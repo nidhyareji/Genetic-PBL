@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Indian antibiotic stewardship evidence and the full 40-strain Maier gut panel.">
+  <meta name="theme-color" content="#f5f6f1">
+  <title>Antibiotic Stewardship Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#review"><span class="brand-mark" aria-hidden="true">✳</span> Stewardship Explorer</a>
+      <nav aria-label="Main navigation">
+        <a href="#review">Case review</a><a href="#gut">Gut bacteria</a><a href="#audit">Audit</a><a href="#methods">Sources</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" id="review" aria-labelledby="headline">
+      <div>
+        <p class="eyebrow">INDIAN ANTIBIOTIC STEWARDSHIP</p>
+        <h1 id="headline">Review the evidence<br>behind an antibiotic.</h1>
+        <p class="lead">Compare adult guideline options, Indian hospital susceptibility results, and what the Maier study found about gut bacteria.</p>
+      </div>
+      <aside class="intro-note"><strong>Research and teaching prototype</strong><p>Use a case that has already been assessed. Clinical review is pending. No patient data is needed.</p></aside>
+    </section>
+
+    <section class="case-panel" aria-labelledby="case-title">
+      <h2 id="case-title">Explore a case</h2>
+      <div class="controls">
+        <label>Assessed presentation<select id="case"></select></label>
+        <label>Antibiotic to review<select id="drug"></select></label>
+      </div>
+      <p class="hint">The selected antibiotic is the subject of review. Guideline options appear below.</p>
+      <div class="evidence-grid" id="review-results" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="gut" aria-labelledby="gut-title">
+      <p class="eyebrow">MAIER ET AL. · SUPPLEMENTARY TABLE S3A</p>
+      <h2 id="gut-title">Gut bacteria atlas</h2>
+      <p class="lead">See which strains were inhibited, what each bacterium has been studied for, and where the evidence stops.</p>
+      <div class="atlas-controls">
+        <label>Antibiotic<select id="atlas-drug"></select></label>
+        <label>Find a bacterium or strain ID<input type="search" id="atlas-search" placeholder="e.g. Roseburia or NT5011"></label>
+        <label>Lab result<select id="atlas-filter"><option value="all">All 40 strains</option><option value="yes">Inhibited in the lab</option><option value="no">No inhibition detected at cutoff</option></select></label>
+      </div>
+      <div class="atlas-status" id="atlas-status" aria-live="polite"></div>
+      <div id="atlas-list" class="atlas-list"></div>
+    </section>
+
+    <section class="section audit" id="audit" aria-labelledby="audit-title">
+      <div>
+        <p class="eyebrow">PRESCRIBING AUDIT</p>
+        <h2 id="audit-title">What if prescriptions were reviewed?</h2>
+        <p>In the Kolkata baseline audit, antibiotics were recorded in <strong>139 of 222</strong> selected visits for non-specific upper respiratory infections. The sliders model hypothetical review activity in that same group.</p>
+        <p class="hint">Expected counts can be fractional. The published study did not test this website.</p>
+        <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6267302/" target="_blank" rel="noopener">Published Kolkata audit, Table 1</a>
+      </div>
+      <div class="audit-controls">
+        <label for="flag">Antibiotic visits flagged <output id="flag-value">50%</output></label><input type="range" id="flag" min="0" max="100" value="50">
+        <label for="action">Flagged visits where review avoids an antibiotic <output id="action-value">50%</output></label><input type="range" id="action" min="0" max="100" value="50">
+        <div class="metrics" id="audit-results" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="methods" aria-labelledby="methods-title">
+      <p class="eyebrow">INTERPRETING THE EVIDENCE</p>
+      <h2 id="methods-title">Sources and limits</h2>
+      <div class="evidence-grid methods" id="source-list"></div>
+    </section>
+  </main>
+  <footer class="wrap footer">Antibiotic Stewardship Explorer <span>Research and teaching</span></footer>
+  <noscript><p class="wrap">Enable JavaScript to use the evidence filters and calculators.</p></noscript>
+</body>
+</html>

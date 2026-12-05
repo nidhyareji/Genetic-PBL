@@ -1,0 +1,8 @@
+﻿antibiotic,tested,inhibition_hits,flag_mismatches,evidence_status,source_url
+Amikacin,40,11,0,Verified against original Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
+Azithromycin,40,39,0,Verified against original Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
+Cefotaxime,40,35,0,Verified against original Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
+Ceftriaxone,0,,,No direct data in Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
+Ciprofloxacin,40,39,0,Verified against original Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
+Meropenem,40,37,0,Verified against original Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
+Nitrofurantoin,40,31,0,Verified against original Maier S3a,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108420/supplementaryFiles
